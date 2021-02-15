@@ -1,4 +1,6 @@
-Poke Abilities で追加されるコアページとパッシブの詳細を載せています。 (バージョン1.0.0時点の情報)
+# Poke Abilities Wiki
+
+「Library of Luina」のMOD「Poke Abilities」で追加されるコアページとパッシブの詳細を載せています。 (バージョン1.0.0時点の情報)
 
 ## 追加されるコアページ
 
