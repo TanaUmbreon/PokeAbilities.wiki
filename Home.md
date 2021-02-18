@@ -32,4 +32,4 @@
 
 |状態名|アイコン|効果|
 |:--|:--:|:--|
-|もらいび|<img src="https://raw.githubusercontent.com/TanaUmbreon/PokeAbilities/main/PokeAbilities/ArtWork/FlashFireBuf.png" alt="[もらいびアイコン]" width="24px" height="24px">|今回の舞台の間、火傷ダメージを受けず、50%の確率で攻撃ダイスの威力+1|
+|もらいび|<img src="https://raw.githubusercontent.com/TanaUmbreon/PokeAbilities/main/PokeAbilities/ArtWork/FlashFireBuf.png" alt="[もらいびアイコン]" width="24px">|今回の舞台の間、火傷ダメージを受けず、50%の確率で攻撃ダイスの威力+1|
