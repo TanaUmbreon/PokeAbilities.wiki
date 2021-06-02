@@ -1,8 +1,8 @@
 # Poke Abilities Wiki
 
-「Library of Ruina」のMODです。当MODで追加されるコアページやパッシブ等の詳細をまとめています。 (バージョン1.5.0時点の情報)
+「Library of Ruina」のMODです。当MODで追加されるコアページやパッシブ等の詳細をまとめています。 (バージョン1.6.0時点の情報)
 
-このMODのコンセプトは、ポケモン原作の特性を良い具合にRuinaで再現して使えるようにするというものです。
+このMODのコンセプトは、ポケモン原作の特性を良い具合にRuinaで再現して使えるようにするというものです。このMODを使用するには、ストーリーを都市疾病まで進める必要があります。
 
 ## 変更されるドロップ内容
 
@@ -14,10 +14,10 @@
 |本名|還元できるコアページ|還元できるバトルページ|
 |:--|:--|:--|
 |謝肉祭の本|謝肉祭のページ　※<br>**イーブイのページ**<br>**シャワーズのページ**<br>**サンダースのページ**<br>**ブースターのページ**|裁断　※<br>食事　※<br>素敵糸が出ます　※<br>きっと美味しいです？　※<br>指令通り　※<br>奇怪な打撃　※<br>**あまごい**|
-|終止符事務所の本|ステファンのページ　※<br>タマキのページ　※<br>**エーフィのページ**<br>**ブラッキーのページ**||
-|視線事務所の本|ダロクのページ　※<br>ボノのページ　※<br>**リーフィアのページ**<br>**グレイシアのページ**<br>**ニンフィアのページ**|<br>**にほんばれ**<br>**あられ**|
-|黒雲会の本|黒雲会 組員のページ　※<br>楊のページ　※<br>銀のページ　※<br>**キャモメのページ**<br>**ペリッパーのページ**|<br>**あまごい**|
-|楔事務所の本|パメリのページ　※<br>パメラのページ　※<br>**クマシュンのページ**<br>**ツンベアーのページ**||
+|終止符事務所の本|ステファンのページ　※<br>タマキのページ　※<br>**エーフィのページ**<br>**ブラッキーのページ**|一点狙い　※<br>凝視　※<br>無差別射撃　※<br>接近戦は嫌だ　※<br>近寄るな　※<br>発射　※<br>ヘッドショット　※<br>ターゲット捕捉　※|
+|視線事務所の本|ダロクのページ　※<br>ボノのページ　※<br>**リーフィアのページ**<br>**グレイシアのページ**<br>**ニンフィアのページ**|観測　※<br>チャンス到来　※<br>拘束の腕　※<br>メンドクサっ　※<br>バチバチ　※<br>電気ショック　※<br>構造分析　※<br>避けられぬ視線　※<br>**にほんばれ**<br>**あられ**|
+|黒雲会の本|黒雲会 組員のページ　※<br>楊のページ　※<br>銀のページ　※<br>**キャモメのページ**<br>**ペリッパーのページ**|墨塗り　※<br>鋭い刃先　※<br>雲の障壁　※<br>快刀乱麻　※<br>飛び散る剣撃　※<br>静かな霧　※<br>裏路地の掟　※<br>後始末　※<br>黒い雲　※<br>**あまごい**|
+|楔事務所の本|パメリのページ　※<br>パメラのページ　※<br>**クマシュンのページ**<br>**ツンベアーのページ**|貫く　※<br>閃光の槍　※<br>激突　※<br>荒れ槍　※<br>快速突き　※|
 
 ## 追加されるコアページ
 
@@ -72,9 +72,9 @@
 
 |ページ名|コスト|性能|
 |:--|:--:|:--|
-|あまごい<br><img src="https://raw.githubusercontent.com/TanaUmbreon/PokeAbilities/main/PokeAbilities/ArtWork/RainDance.png" alt="[あまごい]" width="140px">|3|[使用時] 全てのキャラクターにあめ5を付与<br><br>&lt;防御&gt; 4-6<br>&lt;回避&gt; 5-7|
-|あられ<br><img src="https://raw.githubusercontent.com/TanaUmbreon/PokeAbilities/main/PokeAbilities/ArtWork/Hail.png" alt="[ArtWork未実装]" width="140px">|3|[使用時] 全てのキャラクターにあられ5を付与<br><br>&lt;回避&gt; 4-7 [マッチ勝利] 相手に2ダメージ<br>&lt;回避&gt; 3-4 [マッチ勝利] 相手に2ダメージ|
-|にほんばれ<br><img src="https://raw.githubusercontent.com/TanaUmbreon/PokeAbilities/main/PokeAbilities/ArtWork/SunnyDay.png" alt="[ArtWork未実装]" width="140px">|3|[使用時] 全てのキャラクターににほんばれ5を付与<br><br>&lt;防御&gt; 5-7 [マッチ勝利] 光1回復<br>&lt;防御&gt; 3-4|
+|あまごい<br><img src="https://raw.githubusercontent.com/TanaUmbreon/PokeAbilities/main/PokeAbilities/ArtWork/RainDance.png" alt="[あまごい]" width="140px">|3|[使用時] 全てのキャラクターにあめ5を付与<br><br>&lt;防御&gt; 6-8<br>&lt;回避&gt; 7-9|
+|あられ<br><img src="https://raw.githubusercontent.com/TanaUmbreon/PokeAbilities/main/PokeAbilities/ArtWork/Hail.png" alt="[ArtWork未実装]" width="140px">|3|[使用時] 全てのキャラクターにあられ5を付与<br><br>&lt;回避&gt; 6-9 [マッチ勝利] 相手に2ダメージ<br>&lt;回避&gt; 5-6 [マッチ勝利] 相手に2ダメージ|
+|にほんばれ<br><img src="https://raw.githubusercontent.com/TanaUmbreon/PokeAbilities/main/PokeAbilities/ArtWork/SunnyDay.png" alt="[ArtWork未実装]" width="140px">|3|[使用時] 全てのキャラクターににほんばれ5を付与<br><br>&lt;防御&gt; 7-9 [マッチ勝利] 光1回復<br>&lt;防御&gt; 5-6|
 
 ## 追加される状態
 
